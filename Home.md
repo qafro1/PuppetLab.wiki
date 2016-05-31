@@ -10,7 +10,7 @@ eg.
 VirtualBox-x.x.x-yyyyy-Win.exe -msiparams NETWORKTYPE=NDIS5 
 
 
-Installing release packages on Yum-based systems
+##Header 2 Installing release packages on Yum-based systems
 To enable the Puppet Collection 1 repository, first choose the package based on your operating system and version. The packages are located in the yum.puppetlabs.com repository and named using the following convention:
 
 puppetlabs-release-<COLLECTION>-<OS ABBREVIATION>-<OS VERSION>.noarch.rpm
